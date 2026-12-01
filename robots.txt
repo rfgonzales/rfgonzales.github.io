@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rfgonzales.github.io/sitemap.xml
