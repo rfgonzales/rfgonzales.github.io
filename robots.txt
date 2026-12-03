@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://rfgonzales.github.io/sitemap.xml
+Sitemap: https://fritz-gonzales.is-a.dev/sitemap.xml
